@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.log
+quicktrim-error.log
+QuickTrim.lnk
+*.lnk
+.idea/
+.vscode/
+build/
+dist/
+*.spec
+testdata/
+samples/

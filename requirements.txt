@@ -1,0 +1,4 @@
+av>=12
+numpy
+pillow
+tkinterdnd2>=0.4
