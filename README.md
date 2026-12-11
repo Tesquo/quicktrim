@@ -1,6 +1,8 @@
 # QuickTrim
 
-A small VirtualDub-style video trimmer for Windows, built on FFmpeg and PyAV.
+A china bot 1-shot cus I couldn't be bothered to redownload plugins for virtualdub.
+
+A small video trimmer for Windows, built on FFmpeg and PyAV.
 Open a video, scrub to a frame, mark **In** and **Out**, and save a trimmed
 clip without fighting VirtualDub's AVI-only input.
 
