@@ -7,7 +7,7 @@ where python >nul 2>nul
 if errorlevel 1 (
     where py >nul 2>nul
     if errorlevel 1 (
-        echo Python 3.9 or newer is required.
+        echo Python 3.10 or newer is required.
         echo Install it from https://www.python.org/downloads/ and enable "Add Python to PATH".
         pause
         exit /b 1

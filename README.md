@@ -18,7 +18,7 @@ clip without fighting VirtualDub's AVI-only input.
 ## Requirements
 
 - Windows 10/11 (tested there; macOS/Linux may work but are not the primary target)
-- Python 3.9 or newer, including tkinter
+- Python 3.10 or newer, including tkinter
 - **ffmpeg** available on `PATH`, or selected in the app
 - Python packages installed by the setup script:
   `av`, `numpy`, `pillow`, `tkinterdnd2`
